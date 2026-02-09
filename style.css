@@ -1,0 +1,23 @@
+.gallery {
+    box-sizing: border-box;
+
+}
+.gallery img{
+    width: 100%;
+    max-width: 350px;
+}
+body {
+    margin: 0;
+    font-family; sans-serif;
+    background-color: #b30c0c;
+}
+.header {
+    text-align: center;
+    text-transform: uppercase;
+    padding: 32px;
+    background-color: white;
+    border-bottom: 4px solid #6d004c;
+}
+.gallery{
+    display: flex;
+}
